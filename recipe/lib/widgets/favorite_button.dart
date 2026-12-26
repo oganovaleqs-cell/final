@@ -26,7 +26,7 @@ class _FavoriteButtonState extends State<FavoriteButton> {
 
   Future<void> _handleTap() async {
     setState(() => _scale = 1.32);
-    context.read<FavoritesProvider>().toggle(widget.recipeId);
+    await context.read<FavoritesProvider>().toggleFavorite(widget.recipeId);
     await Future<void>.delayed(const Duration(milliseconds: 140));
     if (mounted) {
       setState(() => _scale = 1.0);

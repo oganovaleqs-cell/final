@@ -43,7 +43,7 @@ class _FavoritesScreenState extends State<FavoritesScreen> {
         action: SnackBarAction(
           label: 'Չեղարկել',
           onPressed: () {
-            context.read<FavoritesProvider>().toggle(removedId);
+            context.read<FavoritesProvider>().toggleFavorite(removedId);
           },
         ),
       ),
